@@ -1,36 +1,39 @@
 # Hi there! 👋 I'm Luís Soares
 
-**Cybersecurity Specialist | MSc Candidate in Computer Science** [cite: 2, 40]
+**Cybersecurity Specialist | MSc Candidate in Computer Science** 
 
-I'm a cybersecurity professional based in Porto, Portugal[cite: 16]. I have hands-on experience in security operations, infrastructure support, and compliance maturity assessments[cite: 6]. 
+I'm a cybersecurity professional based in Porto, Portugal. I have hands-on experience in security operations, infrastructure support, and compliance maturity assessments. 
 
 ### 🕵️‍♂️ About me
 
-- 🔭 Currently working as a **Cybersecurity Specialist** providing support to 550+ organisations under the C-Network Project[cite: 15, 18].
-- 🎓 Completing an **MSc in Computer Science** at ESTG-IPP, holding a BSc in Cybersecurity on Computer Networks[cite: 7, 40, 41, 44].
-- 📚 Currently studying for: **ISO/IEC 27001:2023 Lead Auditor**[cite: 36].
-- 🚩 Actively training on: Labs and CTFs on **TryHackMe** and **Hack The Box**[cite: 49, 50].
-- 📫 How to reach me: **luhesaso@gmail.com**[cite: 3].
+- 🔭 Currently working as a **Cybersecurity Specialist** providing support to 550+ organisations under the C-Network Project.
+- 🎓 Completing an **MSc in Computer Science** at ESTG-IPP, holding a BSc in Cybersecurity on Computer Networks.
+- 📚 Currently studying for: **ISO/IEC 27001:2023 Lead Auditor**.
+- 🚩 Actively training on: Labs and CTFs on **TryHackMe** and **Hack The Box**.
 
 ---
+
+### Thesis
+
+- I'm currently developing my thesis aimed at the external attack surface mapping with agents.
 
 ### 🛠️ Arsenal & Skills
 
 **Programming Languages**
-- Python | Java | C | JavaScript | Scala | SQL [cite: 11]
+- Python | Java | C | JavaScript | Scala | SQL
 
 **Security & Tech Focus**
-- **Defense & Analysis:** Security Operations, SIEM, Digital Forensics, Identity & Access Management, Zeek [cite: 10, 20, 31]
-- **Offense & Audit:** Penetration Testing, Vulnerability Management, IT Auditing [cite: 10, 21]
-- **Engineering & Big Data:** Apache Spark, Hadoop [cite: 10, 12]
+- **Defense & Analysis:** Security Operations, SIEM, Digital Forensics, Identity & Access Management, Zeek
+- **Offense & Audit:** Penetration Testing, Vulnerability Management, IT Auditing
+- **Engineering & Big Data:** Apache Spark, Hadoop
 
 ---
 
 ### 🏆 Certifications & Publications
 
-- **Certification:** Jr. Pentester - TryHackMe [cite: 34, 35, 51]
-- **Ongoing:** ISO/IEC 27001:2023 Lead Auditor [cite: 36]
-- **Publication:** *Analysing Publicly Reported Waiting Times Data in Portuguese Health System* [cite: 53]
+- **Certification:** Jr. Pentester - TryHackMe
+- **Ongoing:** ISO/IEC 27001:2023 Lead Auditor
+- **Publication:** *Analysing Publicly Reported Waiting Times Data in Portuguese Health System*
 
 ---
 
